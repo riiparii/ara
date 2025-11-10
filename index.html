@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Profile Araaa!💗</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Comic Sans MS', cursive;
+        background: linear-gradient(135deg, #ffd1f7, #fff1ff);
+        text-align: center;
+        color: #444;
+    }
+
+    .container {
+        margin-top: 50px;
+        background: #ffffffaa;
+        padding: 25px;
+        border-radius: 20px;
+        width: 80%;
+        max-width: 400px;
+        box-shadow: 0 0 20px #ffb8e6;
+        backdrop-filter: blur(8px);
+        margin-left: auto;
+        margin-right: auto;
+        animation: float 3s infinite ease-in-out;
+        transition: 0.3s ease;
+    }
+
+    @keyframes float {
+        0% { transform: translateY(0px); }
+        50% { transform: translateY(-8px); }
+        100% { transform: translateY(0px); }
+    }
+
+    img {
+        width: 180px;
+        height: 180px;
+        object-fit: cover;
+        border-radius: 50%;
+        border: 5px solid #ff9ad9;
+        box-shadow: 0 0 15px #ff9ad9;
+        transition: 0.4s ease;
+    }
+
+    h1 {
+        font-size: 28px;
+        color: #ff6ac9;
+    }
+
+    .item {
+        background: #fff0f7;
+        padding: 10px;
+        border-radius: 10px;
+        margin-top: 10px;
+        font-size: 18px;
+        box-shadow: 0 0 10px #ffbde9;
+        transition: 0.3s ease;
+    }
+
+
+    img:hover {
+        transform: scale(1.15);
+        box-shadow: 0 0 30px #ff8ad4;
+        border-color: #ff64c7;
+    }
+
+    .item:hover {
+        transform: scale(1.07) translateY(-5px);
+        box-shadow: 0 0 18px #ffd1ef;
+    }
+
+    .container:hover {
+        transform: scale(1.02);
+    }
+
+</style>
+</head>
+<body>
+
+<audio id="backsound" autoplay loop>
+  <source src="nadhif basalamah - penjaga hati (Official Lyric Video) - nadhif basalamah.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+    <img src="hmm.jpg" alt="Foto Pacar">
+    <h1>Mutiara Azizah!💗</h1>
+
+    <div class="item">Umur: 15 Tahun</div>
+    <div class="item">Hobi: Beli matcha, denger musik, dan ngegemesin ❤️</div>
+    <div class="item">Birthday: 21 December 2009 🎂</div>
+</div>
+
+<script>
+document.body.addEventListener("click", function() {
+    document.getElementById("backsound").play();
+});
+</script>
+
+</body>
+</html>
